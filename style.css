@@ -19,7 +19,7 @@ body {
 header {
   text-align: left;
   padding: 20px;
-  border-bottom: 1px solid #222222;
+  border-bottom: 1px solid #000000;
 }
 
 header h1 {
@@ -61,7 +61,7 @@ section {
 /* DOWNLOAD */
 
 .download-section {
-  border-top: 1px solid #222222;
+  border-top: 1px solid #000000;
 }
 
 .download-section > h2 {
@@ -142,7 +142,7 @@ section {
 
 .description,
 .about {
-  border-top: 1px solid #222222;
+  border-top: 1px solid #000000;
 }
 
 section h2 {
@@ -160,7 +160,7 @@ section p {
 footer {
   text-align: center;
   padding: 25px 15px;
-  border-top: 1px solid #222222;
+  border-top: 1px solid #000000;
   color: #777777;
   font-size: 13px;
 }
