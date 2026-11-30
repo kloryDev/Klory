@@ -17,21 +17,36 @@ body {
 /* HEADER */
 
 header {
-  text-align: center;
-  padding: 35px 15px;
-  border-bottom: 1px solid #222;
+  padding: 18px 20px;
+  border-bottom: 1px solid #222222;
+  text-align: left;
 }
 
-header h1 {
-  font-size: 38px;
-  letter-spacing: 6px;
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-brand img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.header-brand h1 {
+  font-size: 25px;
+  letter-spacing: 4px;
+  color: #ffffff;
 }
 
 header p {
   color: #999999;
-  font-size: 11px;
-  margin-top: 10px;
-  letter-spacing: 2px;
+  font-size: 10px;
+  margin-top: 8px;
+  letter-spacing: 1.5px;
+  padding-left: 45px;
 }
 
 /* MAIN */
@@ -67,7 +82,7 @@ section {
 /* DOWNLOAD */
 
 .download-section {
-  border-top: 1px solid #222;
+  border-top: 1px solid #222222;
 }
 
 .download-section > h2 {
@@ -81,6 +96,8 @@ section {
   padding: 22px;
 }
 
+/* APP ICON + NAME */
+
 .app-info {
   display: flex;
   align-items: center;
@@ -88,17 +105,19 @@ section {
   margin-bottom: 25px;
 }
 
-/* SMALL APP ICON */
-
 .app-icon {
-  width: 40px !important;
-  height: 40px !important;
-  min-width: 40px;
-  max-width: 40px;
-  flex: 0 0 40px;
-  border-radius: 9px;
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  max-width: 45px;
+  flex: 0 0 45px;
+  border-radius: 8px;
   object-fit: contain;
   background: #222222;
+}
+
+.app-details {
+  text-align: left;
 }
 
 .app-details h3 {
@@ -130,6 +149,8 @@ section {
   background: #cccccc;
   transform: translateY(-2px);
 }
+
+/* DOWNLOAD NOTE */
 
 .download-note {
   color: #777777;
@@ -168,8 +189,23 @@ footer {
 /* MOBILE */
 
 @media (max-width: 480px) {
-  header h1 {
-    font-size: 32px;
+
+  header {
+    padding: 16px 15px;
+  }
+
+  .header-brand img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .header-brand h1 {
+    font-size: 23px;
+  }
+
+  header p {
+    font-size: 9px;
+    padding-left: 42px;
   }
 
   .hero {
@@ -185,7 +221,8 @@ footer {
   }
 
   .app-icon {
-    width: 40px !important;
-    height: 40px !important;
+    width: 45px;
+    height: 45px;
   }
+
   }
