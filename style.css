@@ -84,15 +84,20 @@ section {
 .app-info {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   margin-bottom: 25px;
 }
 
+/* SMALL APP ICON */
+
 .app-icon {
-  width: 20px;
-  height: 20px;
-  border-radius: 16px;
-  object-fit: cover;
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px;
+  max-width: 40px;
+  flex: 0 0 40px;
+  border-radius: 9px;
+  object-fit: contain;
   background: #222222;
 }
 
@@ -163,7 +168,6 @@ footer {
 /* MOBILE */
 
 @media (max-width: 480px) {
-
   header h1 {
     font-size: 32px;
   }
@@ -181,8 +185,7 @@ footer {
   }
 
   .app-icon {
-    width: 65px;
-    height: 65px;
+    width: 40px !important;
+    height: 40px !important;
   }
-
   }
