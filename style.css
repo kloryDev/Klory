@@ -4,11 +4,17 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: #000000;
   color: #ffffff;
   font-family: Arial, sans-serif;
 }
+
+/* HEADER */
 
 header {
   text-align: center;
@@ -18,25 +24,29 @@ header {
 
 header h1 {
   font-size: 38px;
-  letter-spacing: 5px;
+  letter-spacing: 6px;
 }
 
 header p {
-  color: #999;
-  font-size: 12px;
+  color: #999999;
+  font-size: 11px;
   margin-top: 10px;
   letter-spacing: 2px;
 }
 
+/* MAIN */
+
 main {
   max-width: 850px;
   margin: auto;
-  padding: 25px 20px;
+  padding: 20px;
 }
 
 section {
-  padding: 30px 0;
+  padding: 35px 0;
 }
+
+/* HERO */
 
 .hero {
   text-align: center;
@@ -49,30 +59,85 @@ section {
 }
 
 .hero p {
-  color: #aaa;
+  color: #aaaaaa;
   line-height: 1.8;
-  margin-bottom: 35px;
+  margin-bottom: 30px;
 }
 
+/* DOWNLOAD */
+
+.download-section {
+  border-top: 1px solid #222;
+}
+
+.download-section > h2 {
+  margin-bottom: 20px;
+}
+
+.app-card {
+  background: #151515;
+  border: 1px solid #333333;
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.app-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.app-icon {
+  width: 75px;
+  height: 75px;
+  border-radius: 16px;
+  object-fit: cover;
+  background: #222222;
+}
+
+.app-details h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.app-details p {
+  color: #aaaaaa;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+/* BUTTON */
+
 .download-btn {
-  display: inline-block;
+  display: block;
+  text-align: center;
   background: #ffffff;
   color: #000000;
   text-decoration: none;
-  padding: 15px 30px;
-  border-radius: 8px;
+  padding: 15px;
+  border-radius: 9px;
   font-weight: bold;
   transition: 0.3s;
 }
 
 .download-btn:hover {
   background: #cccccc;
-  transform: translateY(-3px);
+  transform: translateY(-2px);
 }
+
+.download-note {
+  color: #777777;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* DESCRIPTION & ABOUT */
 
 .description,
 .about {
-  border-top: 1px solid #222;
+  border-top: 1px solid #222222;
 }
 
 section h2 {
@@ -81,14 +146,43 @@ section h2 {
 }
 
 section p {
-  color: #aaa;
+  color: #aaaaaa;
   line-height: 1.8;
 }
 
+/* FOOTER */
+
 footer {
   text-align: center;
-  padding: 25px;
-  border-top: 1px solid #222;
-  color: #777;
+  padding: 25px 15px;
+  border-top: 1px solid #222222;
+  color: #777777;
   font-size: 13px;
 }
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+  header h1 {
+    font-size: 32px;
+  }
+
+  .hero {
+    padding: 65px 10px;
+  }
+
+  .hero h2 {
+    font-size: 29px;
+  }
+
+  .app-card {
+    padding: 17px;
+  }
+
+  .app-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  }
